@@ -35,7 +35,7 @@ Sumber: `results/04b_ablasi_comparison.csv`, satu run dengan hyperparameter XGBo
 | Naive Persistence / Random Walk | – | 0,3562 | 51,12 |
 | **A**: TS saja | 4 fitur return & volatilitas | **0,3636** | 51,10 |
 | **B**: TS + NLP dasar | + 11 leksikon + 50 TF-IDF SVD | 0,2612 | 50,91 |
-| **C**: TS + FinBERT | + 50 komponen PCA FinBERT | 0,3322 | 50,97 |
+| **C**: TS + FinBERT | + 50 komponen PCA FinBERT | 0,3835 | 50,97 |
 | **C+**: semua fitur | B + C | 0,3404 | 50,92 |
 
 Model tambahan:
